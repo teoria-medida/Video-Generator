@@ -1,0 +1,1803 @@
+[
+ {
+  "n": 1,
+  "texto": "¿Una bola siempre es redonda? Depende de cómo midas la distancia. Hoy: bolas abiertas y conjuntos abiertos.",
+  "archivo": "audio/beat_01.mp3",
+  "duracion": 8.784,
+  "palabras": [
+   {
+    "t": 0.096,
+    "d": 0.185,
+    "texto": "Una"
+   },
+   {
+    "t": 0.293,
+    "d": 0.255,
+    "texto": "bola"
+   },
+   {
+    "t": 0.559,
+    "d": 0.417,
+    "texto": "siempre"
+   },
+   {
+    "t": 0.988,
+    "d": 0.116,
+    "texto": "es"
+   },
+   {
+    "t": 1.115,
+    "d": 0.486,
+    "texto": "redonda"
+   },
+   {
+    "t": 2.396,
+    "d": 0.475,
+    "texto": "Depende"
+   },
+   {
+    "t": 2.882,
+    "d": 0.116,
+    "texto": "de"
+   },
+   {
+    "t": 3.009,
+    "d": 0.266,
+    "texto": "cómo"
+   },
+   {
+    "t": 3.287,
+    "d": 0.37,
+    "texto": "midas"
+   },
+   {
+    "t": 3.669,
+    "d": 0.081,
+    "texto": "la"
+   },
+   {
+    "t": 3.762,
+    "d": 0.613,
+    "texto": "distancia"
+   },
+   {
+    "t": 5.185,
+    "d": 0.243,
+    "texto": "Hoy"
+   },
+   {
+    "t": 5.706,
+    "d": 0.359,
+    "texto": "bolas"
+   },
+   {
+    "t": 6.076,
+    "d": 0.532,
+    "texto": "abiertas"
+   },
+   {
+    "t": 6.62,
+    "d": 0.069,
+    "texto": "y"
+   },
+   {
+    "t": 6.701,
+    "d": 0.602,
+    "texto": "conjuntos"
+   },
+   {
+    "t": 7.315,
+    "d": 0.637,
+    "texto": "abiertos"
+   }
+  ]
+ },
+ {
+  "n": 2,
+  "texto": "En un espacio métrico con distancia d, la bola abierta de centro x cero y radio r reúne los puntos a distancia menor que r. El borde queda fuera.",
+  "archivo": "audio/beat_02.mp3",
+  "duracion": 9.84,
+  "palabras": [
+   {
+    "t": 0.096,
+    "d": 0.139,
+    "texto": "En"
+   },
+   {
+    "t": 0.247,
+    "d": 0.093,
+    "texto": "un"
+   },
+   {
+    "t": 0.351,
+    "d": 0.405,
+    "texto": "espacio"
+   },
+   {
+    "t": 0.768,
+    "d": 0.394,
+    "texto": "métrico"
+   },
+   {
+    "t": 1.173,
+    "d": 0.15,
+    "texto": "con"
+   },
+   {
+    "t": 1.335,
+    "d": 0.486,
+    "texto": "distancia"
+   },
+   {
+    "t": 1.832,
+    "d": 0.116,
+    "texto": "d"
+   },
+   {
+    "t": 2.203,
+    "d": 0.081,
+    "texto": "la"
+   },
+   {
+    "t": 2.295,
+    "d": 0.232,
+    "texto": "bola"
+   },
+   {
+    "t": 2.538,
+    "d": 0.347,
+    "texto": "abierta"
+   },
+   {
+    "t": 2.897,
+    "d": 0.093,
+    "texto": "de"
+   },
+   {
+    "t": 3.001,
+    "d": 0.324,
+    "texto": "centro"
+   },
+   {
+    "t": 3.337,
+    "d": 0.289,
+    "texto": "x"
+   },
+   {
+    "t": 3.638,
+    "d": 0.266,
+    "texto": "cero"
+   },
+   {
+    "t": 3.916,
+    "d": 0.081,
+    "texto": "y"
+   },
+   {
+    "t": 4.008,
+    "d": 0.359,
+    "texto": "radio"
+   },
+   {
+    "t": 4.379,
+    "d": 0.232,
+    "texto": "r"
+   },
+   {
+    "t": 4.622,
+    "d": 0.394,
+    "texto": "reúne"
+   },
+   {
+    "t": 5.027,
+    "d": 0.197,
+    "texto": "los"
+   },
+   {
+    "t": 5.235,
+    "d": 0.347,
+    "texto": "puntos"
+   },
+   {
+    "t": 5.594,
+    "d": 0.035,
+    "texto": "a"
+   },
+   {
+    "t": 5.64,
+    "d": 0.556,
+    "texto": "distancia"
+   },
+   {
+    "t": 6.207,
+    "d": 0.301,
+    "texto": "menor"
+   },
+   {
+    "t": 6.52,
+    "d": 0.243,
+    "texto": "que"
+   },
+   {
+    "t": 6.775,
+    "d": 0.255,
+    "texto": "r"
+   },
+   {
+    "t": 7.824,
+    "d": 0.174,
+    "texto": "El"
+   },
+   {
+    "t": 8.009,
+    "d": 0.312,
+    "texto": "borde"
+   },
+   {
+    "t": 8.333,
+    "d": 0.301,
+    "texto": "queda"
+   },
+   {
+    "t": 8.646,
+    "d": 0.382,
+    "texto": "fuera"
+   }
+  ]
+ },
+ {
+  "n": 3,
+  "texto": "Si la distancia viene de una norma, basta conocer la bola centrada en el origen: cualquier otra es esa misma bola, trasladada por x cero.",
+  "archivo": "audio/beat_03.mp3",
+  "duracion": 8.376,
+  "palabras": [
+   {
+    "t": 0.096,
+    "d": 0.15,
+    "texto": "Si"
+   },
+   {
+    "t": 0.258,
+    "d": 0.081,
+    "texto": "la"
+   },
+   {
+    "t": 0.351,
+    "d": 0.486,
+    "texto": "distancia"
+   },
+   {
+    "t": 0.849,
+    "d": 0.278,
+    "texto": "viene"
+   },
+   {
+    "t": 1.138,
+    "d": 0.104,
+    "texto": "de"
+   },
+   {
+    "t": 1.254,
+    "d": 0.197,
+    "texto": "una"
+   },
+   {
+    "t": 1.462,
+    "d": 0.278,
+    "texto": "norma"
+   },
+   {
+    "t": 2.006,
+    "d": 0.255,
+    "texto": "basta"
+   },
+   {
+    "t": 2.272,
+    "d": 0.382,
+    "texto": "conocer"
+   },
+   {
+    "t": 2.666,
+    "d": 0.081,
+    "texto": "la"
+   },
+   {
+    "t": 2.758,
+    "d": 0.232,
+    "texto": "bola"
+   },
+   {
+    "t": 3.001,
+    "d": 0.44,
+    "texto": "centrada"
+   },
+   {
+    "t": 3.453,
+    "d": 0.081,
+    "texto": "en"
+   },
+   {
+    "t": 3.545,
+    "d": 0.116,
+    "texto": "el"
+   },
+   {
+    "t": 3.673,
+    "d": 0.394,
+    "texto": "origen"
+   },
+   {
+    "t": 4.344,
+    "d": 0.347,
+    "texto": "cualquier"
+   },
+   {
+    "t": 4.703,
+    "d": 0.278,
+    "texto": "otra"
+   },
+   {
+    "t": 4.992,
+    "d": 0.127,
+    "texto": "es"
+   },
+   {
+    "t": 5.131,
+    "d": 0.162,
+    "texto": "esa"
+   },
+   {
+    "t": 5.305,
+    "d": 0.289,
+    "texto": "misma"
+   },
+   {
+    "t": 5.606,
+    "d": 0.255,
+    "texto": "bola"
+   },
+   {
+    "t": 6.184,
+    "d": 0.59,
+    "texto": "trasladada"
+   },
+   {
+    "t": 6.786,
+    "d": 0.162,
+    "texto": "por"
+   },
+   {
+    "t": 6.96,
+    "d": 0.289,
+    "texto": "x"
+   },
+   {
+    "t": 7.261,
+    "d": 0.301,
+    "texto": "cero"
+   }
+  ]
+ },
+ {
+  "n": 4,
+  "texto": "Con la métrica discreta, dos puntos distintos siempre están a distancia uno. Si el radio es a lo más uno, la bola es solo su centro. Si es mayor que uno, es todo el espacio.",
+  "archivo": "audio/beat_04.mp3",
+  "duracion": 11.88,
+  "palabras": [
+   {
+    "t": 0.096,
+    "d": 0.139,
+    "texto": "Con"
+   },
+   {
+    "t": 0.247,
+    "d": 0.069,
+    "texto": "la"
+   },
+   {
+    "t": 0.328,
+    "d": 0.347,
+    "texto": "métrica"
+   },
+   {
+    "t": 0.687,
+    "d": 0.451,
+    "texto": "discreta"
+   },
+   {
+    "t": 1.474,
+    "d": 0.197,
+    "texto": "dos"
+   },
+   {
+    "t": 1.682,
+    "d": 0.301,
+    "texto": "puntos"
+   },
+   {
+    "t": 1.994,
+    "d": 0.451,
+    "texto": "distintos"
+   },
+   {
+    "t": 2.457,
+    "d": 0.278,
+    "texto": "siempre"
+   },
+   {
+    "t": 2.747,
+    "d": 0.255,
+    "texto": "están"
+   },
+   {
+    "t": 3.013,
+    "d": 0.035,
+    "texto": "a"
+   },
+   {
+    "t": 3.059,
+    "d": 0.567,
+    "texto": "distancia"
+   },
+   {
+    "t": 3.638,
+    "d": 0.312,
+    "texto": "uno"
+   },
+   {
+    "t": 4.757,
+    "d": 0.162,
+    "texto": "Si"
+   },
+   {
+    "t": 4.931,
+    "d": 0.127,
+    "texto": "el"
+   },
+   {
+    "t": 5.069,
+    "d": 0.301,
+    "texto": "radio"
+   },
+   {
+    "t": 5.382,
+    "d": 0.139,
+    "texto": "es"
+   },
+   {
+    "t": 5.532,
+    "d": 0.035,
+    "texto": "a"
+   },
+   {
+    "t": 5.579,
+    "d": 0.093,
+    "texto": "lo"
+   },
+   {
+    "t": 5.683,
+    "d": 0.243,
+    "texto": "más"
+   },
+   {
+    "t": 5.938,
+    "d": 0.208,
+    "texto": "uno"
+   },
+   {
+    "t": 6.412,
+    "d": 0.116,
+    "texto": "la"
+   },
+   {
+    "t": 6.539,
+    "d": 0.347,
+    "texto": "bola"
+   },
+   {
+    "t": 6.898,
+    "d": 0.104,
+    "texto": "es"
+   },
+   {
+    "t": 7.014,
+    "d": 0.243,
+    "texto": "solo"
+   },
+   {
+    "t": 7.269,
+    "d": 0.116,
+    "texto": "su"
+   },
+   {
+    "t": 7.396,
+    "d": 0.405,
+    "texto": "centro"
+   },
+   {
+    "t": 8.611,
+    "d": 0.185,
+    "texto": "Si"
+   },
+   {
+    "t": 8.808,
+    "d": 0.116,
+    "texto": "es"
+   },
+   {
+    "t": 8.935,
+    "d": 0.301,
+    "texto": "mayor"
+   },
+   {
+    "t": 9.248,
+    "d": 0.127,
+    "texto": "que"
+   },
+   {
+    "t": 9.387,
+    "d": 0.301,
+    "texto": "uno"
+   },
+   {
+    "t": 9.954,
+    "d": 0.232,
+    "texto": "es"
+   },
+   {
+    "t": 10.197,
+    "d": 0.255,
+    "texto": "todo"
+   },
+   {
+    "t": 10.463,
+    "d": 0.081,
+    "texto": "el"
+   },
+   {
+    "t": 10.556,
+    "d": 0.509,
+    "texto": "espacio"
+   }
+  ]
+ },
+ {
+  "n": 5,
+  "texto": "En el plano con la norma p, la bola unitaria cambia de forma. Con p igual a uno es un rombo; con p igual a dos, un círculo; y con p infinito, un cuadrado.",
+  "archivo": "audio/beat_05.mp3",
+  "duracion": 10.8,
+  "palabras": [
+   {
+    "t": 0.096,
+    "d": 0.116,
+    "texto": "En"
+   },
+   {
+    "t": 0.224,
+    "d": 0.127,
+    "texto": "el"
+   },
+   {
+    "t": 0.362,
+    "d": 0.289,
+    "texto": "plano"
+   },
+   {
+    "t": 0.663,
+    "d": 0.139,
+    "texto": "con"
+   },
+   {
+    "t": 0.814,
+    "d": 0.069,
+    "texto": "la"
+   },
+   {
+    "t": 0.895,
+    "d": 0.324,
+    "texto": "norma"
+   },
+   {
+    "t": 1.231,
+    "d": 0.208,
+    "texto": "p"
+   },
+   {
+    "t": 1.728,
+    "d": 0.104,
+    "texto": "la"
+   },
+   {
+    "t": 1.844,
+    "d": 0.255,
+    "texto": "bola"
+   },
+   {
+    "t": 2.11,
+    "d": 0.521,
+    "texto": "unitaria"
+   },
+   {
+    "t": 2.643,
+    "d": 0.347,
+    "texto": "cambia"
+   },
+   {
+    "t": 3.001,
+    "d": 0.093,
+    "texto": "de"
+   },
+   {
+    "t": 3.106,
+    "d": 0.382,
+    "texto": "forma"
+   },
+   {
+    "t": 4.294,
+    "d": 0.162,
+    "texto": "Con"
+   },
+   {
+    "t": 4.468,
+    "d": 0.104,
+    "texto": "p"
+   },
+   {
+    "t": 4.583,
+    "d": 0.289,
+    "texto": "igual"
+   },
+   {
+    "t": 4.884,
+    "d": 0.081,
+    "texto": "a"
+   },
+   {
+    "t": 4.977,
+    "d": 0.312,
+    "texto": "uno"
+   },
+   {
+    "t": 5.301,
+    "d": 0.162,
+    "texto": "es"
+   },
+   {
+    "t": 5.475,
+    "d": 0.116,
+    "texto": "un"
+   },
+   {
+    "t": 5.602,
+    "d": 0.312,
+    "texto": "rombo"
+   },
+   {
+    "t": 6.204,
+    "d": 0.185,
+    "texto": "con"
+   },
+   {
+    "t": 6.4,
+    "d": 0.127,
+    "texto": "p"
+   },
+   {
+    "t": 6.539,
+    "d": 0.301,
+    "texto": "igual"
+   },
+   {
+    "t": 6.852,
+    "d": 0.046,
+    "texto": "a"
+   },
+   {
+    "t": 6.91,
+    "d": 0.278,
+    "texto": "dos"
+   },
+   {
+    "t": 7.431,
+    "d": 0.093,
+    "texto": "un"
+   },
+   {
+    "t": 7.535,
+    "d": 0.475,
+    "texto": "círculo"
+   },
+   {
+    "t": 8.218,
+    "d": 0.093,
+    "texto": "y"
+   },
+   {
+    "t": 8.322,
+    "d": 0.185,
+    "texto": "con"
+   },
+   {
+    "t": 8.518,
+    "d": 0.093,
+    "texto": "p"
+   },
+   {
+    "t": 8.623,
+    "d": 0.556,
+    "texto": "infinito"
+   },
+   {
+    "t": 9.387,
+    "d": 0.116,
+    "texto": "un"
+   },
+   {
+    "t": 9.514,
+    "d": 0.475,
+    "texto": "cuadrado"
+   }
+  ]
+ },
+ {
+  "n": 6,
+  "texto": "¿Y si los puntos son funciones? Con la norma uniforme, f está en la bola de f cero si su gráfica cabe completa en una franja de radio r alrededor de f cero.",
+  "archivo": "audio/beat_06.mp3",
+  "duracion": 10.008,
+  "palabras": [
+   {
+    "t": 0.096,
+    "d": 0.069,
+    "texto": "Y"
+   },
+   {
+    "t": 0.177,
+    "d": 0.127,
+    "texto": "si"
+   },
+   {
+    "t": 0.316,
+    "d": 0.197,
+    "texto": "los"
+   },
+   {
+    "t": 0.525,
+    "d": 0.336,
+    "texto": "puntos"
+   },
+   {
+    "t": 0.872,
+    "d": 0.15,
+    "texto": "son"
+   },
+   {
+    "t": 1.034,
+    "d": 0.683,
+    "texto": "funciones"
+   },
+   {
+    "t": 2.512,
+    "d": 0.15,
+    "texto": "Con"
+   },
+   {
+    "t": 2.674,
+    "d": 0.069,
+    "texto": "la"
+   },
+   {
+    "t": 2.755,
+    "d": 0.312,
+    "texto": "norma"
+   },
+   {
+    "t": 3.079,
+    "d": 0.486,
+    "texto": "uniforme"
+   },
+   {
+    "t": 3.796,
+    "d": 0.185,
+    "texto": "f"
+   },
+   {
+    "t": 3.993,
+    "d": 0.185,
+    "texto": "está"
+   },
+   {
+    "t": 4.19,
+    "d": 0.058,
+    "texto": "en"
+   },
+   {
+    "t": 4.259,
+    "d": 0.069,
+    "texto": "la"
+   },
+   {
+    "t": 4.34,
+    "d": 0.243,
+    "texto": "bola"
+   },
+   {
+    "t": 4.595,
+    "d": 0.162,
+    "texto": "de"
+   },
+   {
+    "t": 4.769,
+    "d": 0.174,
+    "texto": "f"
+   },
+   {
+    "t": 4.954,
+    "d": 0.208,
+    "texto": "cero"
+   },
+   {
+    "t": 5.174,
+    "d": 0.116,
+    "texto": "si"
+   },
+   {
+    "t": 5.301,
+    "d": 0.116,
+    "texto": "su"
+   },
+   {
+    "t": 5.428,
+    "d": 0.428,
+    "texto": "gráfica"
+   },
+   {
+    "t": 5.868,
+    "d": 0.232,
+    "texto": "cabe"
+   },
+   {
+    "t": 6.111,
+    "d": 0.44,
+    "texto": "completa"
+   },
+   {
+    "t": 6.562,
+    "d": 0.081,
+    "texto": "en"
+   },
+   {
+    "t": 6.655,
+    "d": 0.162,
+    "texto": "una"
+   },
+   {
+    "t": 6.829,
+    "d": 0.336,
+    "texto": "franja"
+   },
+   {
+    "t": 7.176,
+    "d": 0.081,
+    "texto": "de"
+   },
+   {
+    "t": 7.269,
+    "d": 0.37,
+    "texto": "radio"
+   },
+   {
+    "t": 7.65,
+    "d": 0.232,
+    "texto": "r"
+   },
+   {
+    "t": 7.894,
+    "d": 0.556,
+    "texto": "alrededor"
+   },
+   {
+    "t": 8.461,
+    "d": 0.174,
+    "texto": "de"
+   },
+   {
+    "t": 8.646,
+    "d": 0.208,
+    "texto": "f"
+   },
+   {
+    "t": 8.866,
+    "d": 0.336,
+    "texto": "cero"
+   }
+  ]
+ },
+ {
+  "n": 7,
+  "texto": "Pero si la gráfica se escapa de la franja, aunque sea en un solo punto, f ya no está en la bola.",
+  "archivo": "audio/beat_07.mp3",
+  "duracion": 5.904,
+  "palabras": [
+   {
+    "t": 0.096,
+    "d": 0.127,
+    "texto": "Pero"
+   },
+   {
+    "t": 0.235,
+    "d": 0.116,
+    "texto": "si"
+   },
+   {
+    "t": 0.362,
+    "d": 0.104,
+    "texto": "la"
+   },
+   {
+    "t": 0.478,
+    "d": 0.428,
+    "texto": "gráfica"
+   },
+   {
+    "t": 0.918,
+    "d": 0.081,
+    "texto": "se"
+   },
+   {
+    "t": 1.011,
+    "d": 0.312,
+    "texto": "escapa"
+   },
+   {
+    "t": 1.335,
+    "d": 0.069,
+    "texto": "de"
+   },
+   {
+    "t": 1.416,
+    "d": 0.081,
+    "texto": "la"
+   },
+   {
+    "t": 1.508,
+    "d": 0.336,
+    "texto": "franja"
+   },
+   {
+    "t": 2.168,
+    "d": 0.243,
+    "texto": "aunque"
+   },
+   {
+    "t": 2.423,
+    "d": 0.232,
+    "texto": "sea"
+   },
+   {
+    "t": 2.666,
+    "d": 0.093,
+    "texto": "en"
+   },
+   {
+    "t": 2.77,
+    "d": 0.116,
+    "texto": "un"
+   },
+   {
+    "t": 2.897,
+    "d": 0.243,
+    "texto": "solo"
+   },
+   {
+    "t": 3.152,
+    "d": 0.324,
+    "texto": "punto"
+   },
+   {
+    "t": 3.788,
+    "d": 0.232,
+    "texto": "f"
+   },
+   {
+    "t": 4.032,
+    "d": 0.197,
+    "texto": "ya"
+   },
+   {
+    "t": 4.24,
+    "d": 0.104,
+    "texto": "no"
+   },
+   {
+    "t": 4.356,
+    "d": 0.243,
+    "texto": "está"
+   },
+   {
+    "t": 4.61,
+    "d": 0.069,
+    "texto": "en"
+   },
+   {
+    "t": 4.691,
+    "d": 0.069,
+    "texto": "la"
+   },
+   {
+    "t": 4.772,
+    "d": 0.324,
+    "texto": "bola"
+   }
+  ]
+ },
+ {
+  "n": 8,
+  "texto": "Ahora sí, los conjuntos abiertos. U es abierto si alrededor de cada uno de sus puntos cabe una bola completa dentro de U. Cerca del borde, el radio se achica.",
+  "archivo": "audio/beat_08.mp3",
+  "duracion": 11.448,
+  "palabras": [
+   {
+    "t": 0.096,
+    "d": 0.417,
+    "texto": "Ahora"
+   },
+   {
+    "t": 0.525,
+    "d": 0.243,
+    "texto": "sí"
+   },
+   {
+    "t": 1.045,
+    "d": 0.116,
+    "texto": "los"
+   },
+   {
+    "t": 1.173,
+    "d": 0.602,
+    "texto": "conjuntos"
+   },
+   {
+    "t": 1.786,
+    "d": 0.648,
+    "texto": "abiertos"
+   },
+   {
+    "t": 3.241,
+    "d": 0.093,
+    "texto": "U"
+   },
+   {
+    "t": 3.345,
+    "d": 0.116,
+    "texto": "es"
+   },
+   {
+    "t": 3.472,
+    "d": 0.37,
+    "texto": "abierto"
+   },
+   {
+    "t": 3.854,
+    "d": 0.127,
+    "texto": "si"
+   },
+   {
+    "t": 3.993,
+    "d": 0.509,
+    "texto": "alrededor"
+   },
+   {
+    "t": 4.514,
+    "d": 0.081,
+    "texto": "de"
+   },
+   {
+    "t": 4.606,
+    "d": 0.289,
+    "texto": "cada"
+   },
+   {
+    "t": 4.907,
+    "d": 0.232,
+    "texto": "uno"
+   },
+   {
+    "t": 5.15,
+    "d": 0.093,
+    "texto": "de"
+   },
+   {
+    "t": 5.255,
+    "d": 0.22,
+    "texto": "sus"
+   },
+   {
+    "t": 5.486,
+    "d": 0.347,
+    "texto": "puntos"
+   },
+   {
+    "t": 5.845,
+    "d": 0.255,
+    "texto": "cabe"
+   },
+   {
+    "t": 6.111,
+    "d": 0.174,
+    "texto": "una"
+   },
+   {
+    "t": 6.296,
+    "d": 0.243,
+    "texto": "bola"
+   },
+   {
+    "t": 6.551,
+    "d": 0.475,
+    "texto": "completa"
+   },
+   {
+    "t": 7.037,
+    "d": 0.312,
+    "texto": "dentro"
+   },
+   {
+    "t": 7.361,
+    "d": 0.116,
+    "texto": "de"
+   },
+   {
+    "t": 7.488,
+    "d": 0.174,
+    "texto": "U."
+   },
+   {
+    "t": 8.472,
+    "d": 0.37,
+    "texto": "Cerca"
+   },
+   {
+    "t": 8.854,
+    "d": 0.15,
+    "texto": "del"
+   },
+   {
+    "t": 9.016,
+    "d": 0.301,
+    "texto": "borde"
+   },
+   {
+    "t": 9.56,
+    "d": 0.162,
+    "texto": "el"
+   },
+   {
+    "t": 9.734,
+    "d": 0.336,
+    "texto": "radio"
+   },
+   {
+    "t": 10.081,
+    "d": 0.116,
+    "texto": "se"
+   },
+   {
+    "t": 10.208,
+    "d": 0.44,
+    "texto": "achica"
+   }
+  ]
+ },
+ {
+  "n": 9,
+  "texto": "En la recta real, el intervalo abierto de a a b es abierto: para cada x, tomamos como radio la menor distancia a los extremos, y la bola queda adentro.",
+  "archivo": "audio/beat_09.mp3",
+  "duracion": 9.672,
+  "palabras": [
+   {
+    "t": 0.096,
+    "d": 0.116,
+    "texto": "En"
+   },
+   {
+    "t": 0.224,
+    "d": 0.081,
+    "texto": "la"
+   },
+   {
+    "t": 0.316,
+    "d": 0.312,
+    "texto": "recta"
+   },
+   {
+    "t": 0.64,
+    "d": 0.289,
+    "texto": "real"
+   },
+   {
+    "t": 1.254,
+    "d": 0.081,
+    "texto": "el"
+   },
+   {
+    "t": 1.346,
+    "d": 0.405,
+    "texto": "intervalo"
+   },
+   {
+    "t": 1.763,
+    "d": 0.394,
+    "texto": "abierto"
+   },
+   {
+    "t": 2.168,
+    "d": 0.139,
+    "texto": "de"
+   },
+   {
+    "t": 2.318,
+    "d": 0.139,
+    "texto": "a"
+   },
+   {
+    "t": 2.469,
+    "d": 0.023,
+    "texto": "a"
+   },
+   {
+    "t": 2.504,
+    "d": 0.22,
+    "texto": "b"
+   },
+   {
+    "t": 2.735,
+    "d": 0.139,
+    "texto": "es"
+   },
+   {
+    "t": 2.886,
+    "d": 0.394,
+    "texto": "abierto"
+   },
+   {
+    "t": 3.592,
+    "d": 0.174,
+    "texto": "para"
+   },
+   {
+    "t": 3.777,
+    "d": 0.324,
+    "texto": "cada"
+   },
+   {
+    "t": 4.112,
+    "d": 0.382,
+    "texto": "x"
+   },
+   {
+    "t": 4.761,
+    "d": 0.324,
+    "texto": "tomamos"
+   },
+   {
+    "t": 5.096,
+    "d": 0.22,
+    "texto": "como"
+   },
+   {
+    "t": 5.328,
+    "d": 0.312,
+    "texto": "radio"
+   },
+   {
+    "t": 5.652,
+    "d": 0.104,
+    "texto": "la"
+   },
+   {
+    "t": 5.768,
+    "d": 0.278,
+    "texto": "menor"
+   },
+   {
+    "t": 6.057,
+    "d": 0.532,
+    "texto": "distancia"
+   },
+   {
+    "t": 6.601,
+    "d": 0.023,
+    "texto": "a"
+   },
+   {
+    "t": 6.636,
+    "d": 0.162,
+    "texto": "los"
+   },
+   {
+    "t": 6.809,
+    "d": 0.579,
+    "texto": "extremos"
+   },
+   {
+    "t": 7.573,
+    "d": 0.069,
+    "texto": "y"
+   },
+   {
+    "t": 7.654,
+    "d": 0.116,
+    "texto": "la"
+   },
+   {
+    "t": 7.782,
+    "d": 0.278,
+    "texto": "bola"
+   },
+   {
+    "t": 8.071,
+    "d": 0.359,
+    "texto": "queda"
+   },
+   {
+    "t": 8.441,
+    "d": 0.405,
+    "texto": "adentro"
+   }
+  ]
+ },
+ {
+  "n": 10,
+  "texto": "Pero si incluimos el extremo b, falla. Toda bola centrada en b, por pequeña que sea, se sale del intervalo. Así que este intervalo no es abierto.",
+  "archivo": "audio/beat_10.mp3",
+  "duracion": 10.968,
+  "palabras": [
+   {
+    "t": 0.096,
+    "d": 0.15,
+    "texto": "Pero"
+   },
+   {
+    "t": 0.258,
+    "d": 0.127,
+    "texto": "si"
+   },
+   {
+    "t": 0.397,
+    "d": 0.625,
+    "texto": "incluimos"
+   },
+   {
+    "t": 1.034,
+    "d": 0.093,
+    "texto": "el"
+   },
+   {
+    "t": 1.138,
+    "d": 0.509,
+    "texto": "extremo"
+   },
+   {
+    "t": 1.659,
+    "d": 0.22,
+    "texto": "b"
+   },
+   {
+    "t": 2.099,
+    "d": 0.417,
+    "texto": "falla"
+   },
+   {
+    "t": 3.31,
+    "d": 0.208,
+    "texto": "Toda"
+   },
+   {
+    "t": 3.53,
+    "d": 0.232,
+    "texto": "bola"
+   },
+   {
+    "t": 3.773,
+    "d": 0.463,
+    "texto": "centrada"
+   },
+   {
+    "t": 4.248,
+    "d": 0.116,
+    "texto": "en"
+   },
+   {
+    "t": 4.375,
+    "d": 0.185,
+    "texto": "b"
+   },
+   {
+    "t": 4.826,
+    "d": 0.15,
+    "texto": "por"
+   },
+   {
+    "t": 4.988,
+    "d": 0.405,
+    "texto": "pequeña"
+   },
+   {
+    "t": 5.405,
+    "d": 0.104,
+    "texto": "que"
+   },
+   {
+    "t": 5.521,
+    "d": 0.347,
+    "texto": "sea"
+   },
+   {
+    "t": 6.192,
+    "d": 0.139,
+    "texto": "se"
+   },
+   {
+    "t": 6.343,
+    "d": 0.301,
+    "texto": "sale"
+   },
+   {
+    "t": 6.655,
+    "d": 0.139,
+    "texto": "del"
+   },
+   {
+    "t": 6.806,
+    "d": 0.556,
+    "texto": "intervalo"
+   },
+   {
+    "t": 8.171,
+    "d": 0.266,
+    "texto": "Así"
+   },
+   {
+    "t": 8.449,
+    "d": 0.15,
+    "texto": "que"
+   },
+   {
+    "t": 8.611,
+    "d": 0.208,
+    "texto": "este"
+   },
+   {
+    "t": 8.831,
+    "d": 0.475,
+    "texto": "intervalo"
+   },
+   {
+    "t": 9.317,
+    "d": 0.232,
+    "texto": "no"
+   },
+   {
+    "t": 9.56,
+    "d": 0.15,
+    "texto": "es"
+   },
+   {
+    "t": 9.722,
+    "d": 0.428,
+    "texto": "abierto"
+   }
+  ]
+ },
+ {
+  "n": 11,
+  "texto": "El vacío y el espacio completo siempre son abiertos. Lo demás lo decide la métrica: con la métrica discreta, todo conjunto es abierto, porque la bola de radio un medio es solo el punto.",
+  "archivo": "audio/beat_11.mp3",
+  "duracion": 11.568,
+  "palabras": [
+   {
+    "t": 0.096,
+    "d": 0.139,
+    "texto": "El"
+   },
+   {
+    "t": 0.247,
+    "d": 0.417,
+    "texto": "vacío"
+   },
+   {
+    "t": 0.675,
+    "d": 0.104,
+    "texto": "y"
+   },
+   {
+    "t": 0.791,
+    "d": 0.093,
+    "texto": "el"
+   },
+   {
+    "t": 0.895,
+    "d": 0.405,
+    "texto": "espacio"
+   },
+   {
+    "t": 1.312,
+    "d": 0.463,
+    "texto": "completo"
+   },
+   {
+    "t": 1.786,
+    "d": 0.37,
+    "texto": "siempre"
+   },
+   {
+    "t": 2.168,
+    "d": 0.208,
+    "texto": "son"
+   },
+   {
+    "t": 2.388,
+    "d": 0.625,
+    "texto": "abiertos"
+   },
+   {
+    "t": 3.819,
+    "d": 0.139,
+    "texto": "Lo"
+   },
+   {
+    "t": 3.97,
+    "d": 0.312,
+    "texto": "demás"
+   },
+   {
+    "t": 4.294,
+    "d": 0.093,
+    "texto": "lo"
+   },
+   {
+    "t": 4.398,
+    "d": 0.347,
+    "texto": "decide"
+   },
+   {
+    "t": 4.757,
+    "d": 0.081,
+    "texto": "la"
+   },
+   {
+    "t": 4.85,
+    "d": 0.417,
+    "texto": "métrica"
+   },
+   {
+    "t": 5.579,
+    "d": 0.127,
+    "texto": "con"
+   },
+   {
+    "t": 5.718,
+    "d": 0.069,
+    "texto": "la"
+   },
+   {
+    "t": 5.799,
+    "d": 0.37,
+    "texto": "métrica"
+   },
+   {
+    "t": 6.181,
+    "d": 0.475,
+    "texto": "discreta"
+   },
+   {
+    "t": 6.956,
+    "d": 0.208,
+    "texto": "todo"
+   },
+   {
+    "t": 7.176,
+    "d": 0.475,
+    "texto": "conjunto"
+   },
+   {
+    "t": 7.662,
+    "d": 0.139,
+    "texto": "es"
+   },
+   {
+    "t": 7.812,
+    "d": 0.382,
+    "texto": "abierto"
+   },
+   {
+    "t": 8.438,
+    "d": 0.208,
+    "texto": "porque"
+   },
+   {
+    "t": 8.657,
+    "d": 0.081,
+    "texto": "la"
+   },
+   {
+    "t": 8.75,
+    "d": 0.232,
+    "texto": "bola"
+   },
+   {
+    "t": 8.993,
+    "d": 0.093,
+    "texto": "de"
+   },
+   {
+    "t": 9.097,
+    "d": 0.324,
+    "texto": "radio"
+   },
+   {
+    "t": 9.433,
+    "d": 0.127,
+    "texto": "un"
+   },
+   {
+    "t": 9.572,
+    "d": 0.347,
+    "texto": "medio"
+   },
+   {
+    "t": 9.931,
+    "d": 0.15,
+    "texto": "es"
+   },
+   {
+    "t": 10.093,
+    "d": 0.243,
+    "texto": "solo"
+   },
+   {
+    "t": 10.347,
+    "d": 0.081,
+    "texto": "el"
+   },
+   {
+    "t": 10.44,
+    "d": 0.324,
+    "texto": "punto"
+   }
+  ]
+ },
+ {
+  "n": 12,
+  "texto": "Reto: en el plano, ¿es abierto el semiplano y mayor que cero? ¿Y un solo punto, con la distancia usual? Te leo en los comentarios.",
+  "archivo": "audio/beat_12.mp3",
+  "duracion": 10.104,
+  "palabras": [
+   {
+    "t": 0.096,
+    "d": 0.405,
+    "texto": "Reto"
+   },
+   {
+    "t": 0.768,
+    "d": 0.127,
+    "texto": "en"
+   },
+   {
+    "t": 0.906,
+    "d": 0.116,
+    "texto": "el"
+   },
+   {
+    "t": 1.034,
+    "d": 0.336,
+    "texto": "plano"
+   },
+   {
+    "t": 1.67,
+    "d": 0.162,
+    "texto": "es"
+   },
+   {
+    "t": 1.844,
+    "d": 0.382,
+    "texto": "abierto"
+   },
+   {
+    "t": 2.237,
+    "d": 0.069,
+    "texto": "el"
+   },
+   {
+    "t": 2.318,
+    "d": 0.706,
+    "texto": "semiplano"
+   },
+   {
+    "t": 3.036,
+    "d": 0.093,
+    "texto": "y"
+   },
+   {
+    "t": 3.14,
+    "d": 0.324,
+    "texto": "mayor"
+   },
+   {
+    "t": 3.476,
+    "d": 0.104,
+    "texto": "que"
+   },
+   {
+    "t": 3.592,
+    "d": 0.347,
+    "texto": "cero"
+   },
+   {
+    "t": 4.734,
+    "d": 0.116,
+    "texto": "Y"
+   },
+   {
+    "t": 4.861,
+    "d": 0.139,
+    "texto": "un"
+   },
+   {
+    "t": 5.012,
+    "d": 0.243,
+    "texto": "solo"
+   },
+   {
+    "t": 5.266,
+    "d": 0.359,
+    "texto": "punto"
+   },
+   {
+    "t": 5.845,
+    "d": 0.127,
+    "texto": "con"
+   },
+   {
+    "t": 5.984,
+    "d": 0.035,
+    "texto": "la"
+   },
+   {
+    "t": 6.03,
+    "d": 0.498,
+    "texto": "distancia"
+   },
+   {
+    "t": 6.539,
+    "d": 0.463,
+    "texto": "usual"
+   },
+   {
+    "t": 7.801,
+    "d": 0.104,
+    "texto": "Te"
+   },
+   {
+    "t": 7.917,
+    "d": 0.324,
+    "texto": "leo"
+   },
+   {
+    "t": 8.252,
+    "d": 0.069,
+    "texto": "en"
+   },
+   {
+    "t": 8.333,
+    "d": 0.139,
+    "texto": "los"
+   },
+   {
+    "t": 8.484,
+    "d": 0.787,
+    "texto": "comentarios"
+   }
+  ]
+ }
+]

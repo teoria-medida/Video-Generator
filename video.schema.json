@@ -1,0 +1,49 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "video.schema.json",
+  "title": "Configuración de un video",
+  "description": "Primer bloque ```json de videos/<slug>/narrativa_*.md. Solo 'diseno' es obligatorio; lo demás toma el valor por defecto.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["diseno"],
+  "properties": {
+    "$schema": {
+      "type": "string",
+      "description": "Opcional: ruta a este esquema, para que el editor autocomplete."
+    },
+    "diseno": {
+      "type": "string",
+      "enum": ["pacman", "geometric_plane"],
+      "description": "Estilo del video: carpeta de disenos/ (su manual es disenos/<diseno>/DISENO.md)."
+    },
+    "duracion_s": {
+      "type": "integer",
+      "minimum": 30,
+      "maximum": 300,
+      "default": 90,
+      "description": "Duración objetivo en segundos (90 ≈ 1:30). Claude ajusta el guion a ella y verificar.py avisa si la voz se aleja más de ±15 %."
+    },
+    "voz": {
+      "type": "string",
+      "pattern": "^[a-z]{2}-[A-Z]{2}-\\w+Neural$",
+      "default": "es-MX-DaliaNeural",
+      "description": "Voz de edge-tts. Catálogo y muestras: setup/voces/VOCES.md."
+    },
+    "ritmo": {
+      "type": "string",
+      "pattern": "^[+-]\\d{1,2}%$",
+      "default": "+8%",
+      "description": "Velocidad de la voz respecto a la normal: '+0%', '+8%', '-5%'…"
+    },
+    "logo": {
+      "type": "boolean",
+      "default": true,
+      "description": "Marca de agua setup/motor/marca/logo.webp (posición según el diseño)."
+    },
+    "subtitulos": {
+      "type": "boolean",
+      "default": true,
+      "description": "Subtítulos karaoke quemados en el video, con el estilo del diseño."
+    }
+  }
+}

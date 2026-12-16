@@ -1,0 +1,14 @@
+# entorno
+.venv/
+__pycache__/
+*.pyc
+
+# generado (se regenera con instalar.sh o producir.py)
+videos/*/salida/
+media/
+disenos/*/_cache/
+setup/motor/sonidos/_gen/
+setup/voces/muestras/*/
+
+# respaldos
+*.tar.gz

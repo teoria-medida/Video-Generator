@@ -1,0 +1,18 @@
+# Videos didácticos verticales (Manim + voz edge-tts + subtítulos + logo)
+#
+# Uso, en cualquier directorio:
+#   python3 -m venv .venv
+#   .venv/bin/pip install -r setup/requirements.txt   (o simplemente: bash setup/instalar.sh)
+#
+# Dependencias del sistema (Debian/Ubuntu):
+#   sudo apt install ffmpeg libcairo2-dev libpango1.0-dev pkg-config \
+#                    texlive texlive-latex-extra texlive-fonts-extra dvisvgm fonts-dejavu fonts-lmodern
+#   - ffmpeg debe incluir libass (filtro `ass`) para quemar los subtítulos.
+#   - edge-tts necesita internet (voces neuronales de Microsoft).
+
+manim==0.21.0
+edge-tts==7.3.1
+mutagen==1.48.1
+numpy==2.4.6
+# Pillow 12 o superior rompe ImageMobject en manim 0.21 ("Invalid mode for data type")
+pillow==11.3.0
