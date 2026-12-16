@@ -47,7 +47,11 @@ case "$ACCION" in
     fi
     mapfile -t MP4 < <(assets "$SLUG")
     if [[ ${#MP4[@]} -eq 0 ]]; then
-      echo "Aviso: no hay mp4 final en videos/$SLUG/salida/; al recuperarlo habrá que producirlo de nuevo."
+      if gh release view "video-$SLUG" >/dev/null 2>&1; then
+        echo "Sin mp4 local: se conserva lo que ya tiene la Release video-$SLUG."
+      else
+        echo "Aviso: no hay mp4 final en videos/$SLUG/salida/ ni Release; al recuperarlo habrá que producirlo de nuevo."
+      fi
     elif gh release view "video-$SLUG" >/dev/null 2>&1; then
       gh release upload "video-$SLUG" "${MP4[@]}" --clobber
     else
@@ -62,7 +66,7 @@ case "$ACCION" in
   recuperar)
     [[ -n "$SLUG" ]] || uso
     excluidos | grep -qx "$SLUG" || { echo "videos/$SLUG no está archivado."; exit 1; }
-    excluidos | grep -vx "$SLUG" | aplicar
+    { excluidos | grep -vx "$SLUG" || true; } | aplicar   # grep sin salida (último archivado) devuelve 1
     echo "✓ videos/$SLUG recuperado desde git"
     if gh release view "video-$SLUG" >/dev/null 2>&1; then
       mkdir -p "videos/$SLUG/salida"
