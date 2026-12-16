@@ -1,6 +1,7 @@
 ```json
 {
   "diseno": "pacman",
+  "formato": "9:16",
   "duracion_s": 120,
   "voz": "es-MX-DaliaNeural",
   "ritmo": "+8%",

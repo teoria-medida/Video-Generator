@@ -16,6 +16,12 @@
       "enum": ["pacman", "geometric_plane"],
       "description": "Estilo del video: carpeta de disenos/ (su manual es disenos/<diseno>/DISENO.md)."
     },
+    "formato": {
+      "type": "string",
+      "enum": ["9:16", "16:9"],
+      "default": "9:16",
+      "description": "Proporción del video: 9:16 vertical (reels, shorts) o 16:9 horizontal (YouTube, clase)."
+    },
     "duracion_s": {
       "type": "integer",
       "minimum": 30,

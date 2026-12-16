@@ -17,7 +17,8 @@ def generar_fondo(w=1080, h=1920, semilla=7, luna=True):
     ruta = CACHE / f"fondo_{w}x{h}_{semilla}_{int(luna)}.png"
     if ruta.exists():
         return str(ruta)
-    k = w / 1080
+    k = h / 1920               # escala de trazos: misma medida en unidades en 9:16 y 16:9
+    u = h * 9 / 16             # ancho de referencia (= w en 9:16) para radios de luces
     img = Image.new("RGBA", (w, h))
     d = ImageDraw.Draw(img)
     top, bot = _hex("#060816"), _hex("#090B19")
@@ -32,7 +33,7 @@ def generar_fondo(w=1080, h=1920, semilla=7, luna=True):
         (0.28, 0.17, 0.33, "#1E1A3C", 150), (0.95, 0.60, 0.30, "#0F2A38", 150),
         (0.34, 0.77, 0.32, "#22142A", 140), (0.80, 0.05, 0.10, "#1B2040", 90),
     ]:
-        dc.ellipse([(cx - r) * w, cy * h - r * w, (cx + r) * w, cy * h + r * w], fill=_hex(col, a))
+        dc.ellipse([cx * w - r * u, cy * h - r * u, cx * w + r * u, cy * h + r * u], fill=_hex(col, a))
     capa = capa.filter(ImageFilter.GaussianBlur(28 * k))
     img = Image.alpha_composite(img, capa)
 

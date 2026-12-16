@@ -13,12 +13,17 @@ from disenos.geometric_plane.tema import AZUL, TEAL, AMBAR, DORADO, CIAN, BLANCO
 ```
 
 ## Formato y composición
-- Vertical 9:16, 1080×1920, 30 fps; lienzo de 9 × 16 unidades.
+- **9:16** (por defecto): 1080×1920, 30 fps, lienzo de 9 × 16 unidades. **16:9**: 1920×1080, lienzo de 28.4 × 16 (misma altura; ver *Composición en 16:9*).
 - **Título de sección** arriba (y ≈ 6.75): serif blanco con una línea fina del color del beat. El gancho usa una **portada en versalitas** (`titulo_principal`).
 - **Dibujo** al centro (y ≈ 5.5 a −1.2): vive en coordenadas del plano y la cámara se mueve sobre él.
 - **Panel de ecuaciones** abajo (y ≈ −1.5 a −5.4), con pestaña ("Sea", "Lema", "p.d.").
 - **Subtítulos** debajo de y = −6.1. Marca de agua arriba a la izquierda, pequeña.
 - El título, el panel, la banda superior y el fondo están **fijos en pantalla** (`self.hud(mob, capa)`): el zoom no los mueve, y el dibujo ampliado pasa por debajo de ellos (z_index).
+
+### Composición en 16:9
+- Las zonas **y** no cambian (título en y ≈ 6.75, subtítulos debajo de y = -6.1).
+- Usa el ancho en **dos columnas**: el dibujo a la izquierda (centro en x ≈ -7) y el panel de ecuaciones a la derecha, con `self.panel(…, x=7, y=1.0)`. El panel sube a la altura del dibujo y deja libre la franja baja.
+- `self.zoom(centro, ancho)`: sin zoom, el ancho es `ANCHO_U` (28.4). Un zoom sobre una figura usa anchos de 10 a 16; por debajo de eso el HUD (título, panel) se encoge con la cámara de la misma forma que en 9:16.
 
 ## Fondo
 - Pizarra azul-verdosa muy oscura con viñeta: centro `#232A31`, bordes `#11161B`.

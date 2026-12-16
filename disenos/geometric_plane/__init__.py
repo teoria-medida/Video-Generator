@@ -65,7 +65,7 @@ class EscenaGeometrica(EscenaNarrada):
     # ── capa fija en pantalla (HUD) ──
     def hud(self, mob, capa=None):
         """Fija `mob` a la pantalla: sus coordenadas actuales se leen como coordenadas de pantalla
-        (lienzo de 9 × 16 centrado en el origen) y se mantienen aunque la cámara haga zoom o se mueva.
+        (lienzo de ANCHO_U × 16 centrado en el origen: 9 × 16 o 28.4 × 16) y se mantienen aunque la cámara haga zoom o se mueva.
         `capa` (z_index) lo pone por encima del dibujo: CAPA_PANEL, CAPA_TITULO…"""
         if capa is not None:
             mob.set_z_index(capa)
@@ -99,7 +99,7 @@ class EscenaGeometrica(EscenaNarrada):
 
     # ── cámara ──
     def zoom(self, centro, ancho=None, run_time=1.4, rate_func=smooth, sonido=True):
-        """Mueve la cámara a `centro` (coordenadas del plano) con un ancho de cuadro `ancho` (9 = sin zoom)."""
+        """Mueve la cámara a `centro` (coordenadas del plano) con un ancho de cuadro `ancho` (ANCHO_U = sin zoom: 9 en 9:16, 28.4 en 16:9)."""
         f = self.camera.frame
         anim = f.animate(run_time=run_time, rate_func=rate_func).move_to(np.array(centro, dtype=float))
         if ancho is not None:
@@ -146,14 +146,15 @@ class EscenaGeometrica(EscenaNarrada):
         self.titulo = nuevo
 
     # ── panel de ecuaciones (fijo en pantalla, por encima del dibujo) ──
-    def panel(self, contenido, rotulo=None, color=AZUL, y=None, ancho=8.3, alto=None, run_time=0.5, sonido=True):
+    def panel(self, contenido, rotulo=None, color=AZUL, y=None, ancho=8.3, alto=None, run_time=0.5, sonido=True, x=0.0):
         """Cambia el panel de ecuaciones: se va el anterior (con sus líneas) y entra la caja nueva, vacía.
         `contenido` es un VGroup ya armado (líneas alineadas); se centra en la caja y cada línea queda
-        fija en pantalla, lista para aparecer con Write/FadeIn. Devuelve `contenido`."""
+        fija en pantalla, lista para aparecer con Write/FadeIn. Devuelve `contenido`.
+        `x` desplaza la caja (en 16:9, p. ej. x=7 deja el dibujo a la izquierda y las ecuaciones a la derecha)."""
         y = Y_ECUACIONES - 0.15 if y is None else y
         extra = 0.45 if rotulo else 0.0
         alto = alto or max(1.4, contenido.height + 0.9 + extra)
-        caja = Panel(ancho, alto, rotulo, color).move_to([0, y, 0])
+        caja = Panel(ancho, alto, rotulo, color).move_to([x, y, 0])
         if contenido.width > ancho - 0.6:
             contenido.scale_to_fit_width(ancho - 0.6)
         contenido.move_to(caja.caja.get_center() + DOWN * extra / 2)

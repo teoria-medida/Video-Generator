@@ -1,13 +1,14 @@
 """Pruebas del stack: diseños, videos (narrativa + config JSON), guiones, subtítulos, sonidos y un render de humo por diseño.
 
 Uso:  .venv/bin/python setup/herramientas/verificar.py [--rapido] [--diseno NOMBRE]
-      --rapido  omite el render de humo (unos segundos por diseño)
+      --rapido  omite el render de humo (unos segundos por diseño y formato: 9:16 y 16:9)
 Sale con código 1 si algo falla.
 """
 import argparse
 import json
 import os
 import re
+import shutil
 import subprocess
 import sys
 import tempfile
@@ -63,14 +64,15 @@ def revisar_diseno(nombre):
         falla(f"{nombre}: ESTILO_SUBTITULOS debe ser un dict con {sorted(CLAVES_SUBS)}")
     else:
         from subtitulos import cabecera
-        cab = cabecera(est)
-        if "Style: Sub," not in cab or "{" in cab:
-            falla(f"{nombre}: la cabecera .ass no se formó bien")
+        for formato in ("9:16", "16:9"):
+            cab = cabecera(est, formato)
+            if "Style: Sub," not in cab or "{" in cab:
+                falla(f"{nombre}: la cabecera .ass {formato} no se formó bien")
     doc = RAIZ / "disenos" / nombre / "DISENO.md"
     if not doc.exists():
         falla(f"{nombre}: falta DISENO.md (el manual de estilo)")
     elif not re.search(r"^> ", doc.read_text(encoding="utf-8"), re.M):
-        aviso(f"{nombre}: DISENO.md sin línea '> descripción' (la usa el menú de nuevo-video.sh)")
+        aviso(f"{nombre}: DISENO.md sin línea '> descripción' (el resumen del diseño)")
     if not fallas or not any(f.startswith(nombre + ":") for f in fallas):
         ok(f"diseño {nombre}: {escenas[0].__name__ if escenas else '?'}, {len(escenas[0].COLORES) if escenas else 0} colores, subtítulos en {est.get('fuente') if est else '?'}")
     return mod
@@ -113,7 +115,7 @@ def revisar_video(carpeta):
         if abs(total - cfg["duracion_s"]) > 0.15 * cfg["duracion_s"]:
             aviso(f"{slug}: la voz dura {total:.0f} s y \"duracion_s\" pide {cfg['duracion_s']} s (±15 %)")
     if not problemas:
-        ok(f"video {slug}: diseño {cfg['diseno']}, {len(beats)} beats, objetivo {cfg['duracion_s']} s,"
+        ok(f"video {slug}: diseño {cfg['diseno']} {cfg['formato']}, {len(beats)} beats, objetivo {cfg['duracion_s']} s,"
            f" logo {'sí' if cfg['logo'] else 'no'}, subtítulos {'sí' if cfg['subtitulos'] else 'no'}")
 
 
@@ -152,7 +154,7 @@ class Humo(Base):
 '''
 
 
-def render_humo(nombre):
+def render_humo(nombre, formato, guardar=None):
     with tempfile.TemporaryDirectory(prefix=f"humo_{nombre}_") as tmp:
         tmp = Path(tmp)
         colores = list(next(v for v in vars(dis.cargar(nombre)).values()
@@ -161,22 +163,33 @@ def render_humo(nombre):
             f"## 1 | Prueba de humo | {colores[0]}\nUno dos tres cuatro.\n\n## 2 | Segunda sección | {colores[1]}\nCinco seis siete.\n",
             encoding="utf-8")
         (tmp / "escena.py").write_text(textwrap.dedent(ESCENA_HUMO.format(raiz=str(RAIZ), nombre=nombre)), encoding="utf-8")
-        env = dict(os.environ, CALIDAD="preview", SIN_AUDIO="1")
+        env = dict(os.environ, CALIDAD="preview", SIN_AUDIO="1", FORMATO=formato)
         r = subprocess.run([sys.executable, "-m", "manim", "render", "-q", "l", "--disable_caching", "--media_dir",
                             str(tmp / "media"), str(tmp / "escena.py"), "Humo"],
                            cwd=RAIZ, env=env, capture_output=True, text=True)
         videos = list((tmp / "media").rglob("Humo.mp4"))
         if r.returncode != 0 or not videos:
-            falla(f"render de humo {nombre}: {r.stderr.strip().splitlines()[-1] if r.stderr.strip() else 'sin video'}")
+            falla(f"render de humo {nombre} {formato}: {r.stderr.strip().splitlines()[-1] if r.stderr.strip() else 'sin video'}")
             return
         tl = json.loads((tmp / "salida" / "linea_tiempo.json").read_text())
-        ok(f"render de humo {nombre}: {len(tl['beats'])} beats, {tl['total']:.1f}s")
+        w, h = (int(v) for v in subprocess.check_output(
+            ["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=width,height",
+             "-of", "csv=p=0", str(videos[0])], text=True).strip().split(",")[:2])
+        esperado = (540, 960) if formato == "9:16" else (960, 540)
+        if (w, h) != esperado:
+            falla(f"render de humo {nombre} {formato}: salió {w}×{h}, se esperaba {esperado[0]}×{esperado[1]}")
+            return
+        if guardar:
+            Path(guardar).mkdir(parents=True, exist_ok=True)
+            shutil.copy(videos[0], Path(guardar) / f"humo_{nombre}_{formato.replace(':', 'x')}.mp4")
+        ok(f"render de humo {nombre} {formato}: {w}×{h}, {len(tl['beats'])} beats, {tl['total']:.1f}s")
 
 
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--rapido", action="store_true")
     ap.add_argument("--diseno")
+    ap.add_argument("--guardar-humo", metavar="DIR", help="copia los videos de humo a DIR para revisarlos")
     a = ap.parse_args()
 
     nombres = [a.diseno] if a.diseno else dis.disponibles()
@@ -191,7 +204,8 @@ def main():
     if not a.rapido:
         print("Render de humo (muda, preview)")
         for n in nombres:
-            render_humo(n)
+            for formato in ("9:16", "16:9"):
+                render_humo(n, formato, a.guardar_humo)
     print()
     if fallas:
         print(f"\033[31m{len(fallas)} falla(s)\033[0m, {len(avisos)} aviso(s)")

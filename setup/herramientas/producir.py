@@ -1,10 +1,10 @@
 """Una sola orden: voz → animación → subtítulos → video final.
 
-La configuración (diseño, voz, ritmo, logo, subtítulos) es el bloque JSON de
+La configuración (diseño, formato, voz, ritmo, logo, subtítulos) es el bloque JSON de
 videos/<slug>/narrativa_*.md; las opciones de la línea de órdenes tienen prioridad.
 
 Uso:
-  python setup/herramientas/producir.py <slug> [--voz VOZ] [--ritmo +0%] [--calidad final|preview]
+  python setup/herramientas/producir.py <slug> [--voz VOZ] [--ritmo +0%] [--calidad final|preview] [--formato 9:16|16:9]
                                          [--reusar-audio] [--reusar-render] [--sin-subtitulos] [--sin-logo]
                                          [--sufijo NOMBRE]
   --reusar-render  no vuelve a animar: rehace solo logo y subtítulos sobre el último render de Manim
@@ -43,6 +43,7 @@ def main():
     ap.add_argument("--voz")
     ap.add_argument("--ritmo")
     ap.add_argument("--calidad", default="final", choices=["final", "preview"])
+    ap.add_argument("--formato", choices=["9:16", "16:9"], help="por defecto, el del JSON")
     ap.add_argument("--reusar-audio", action="store_true")
     ap.add_argument("--reusar-render", action="store_true")
     ap.add_argument("--sin-subtitulos", action="store_true")
@@ -55,11 +56,11 @@ def main():
     from motor.diseno import cargar, config_video
     cfg = config_video(a.slug)
     diseno = cfg["diseno"]
-    voz, ritmo = a.voz or cfg["voz"], a.ritmo or cfg["ritmo"]
+    voz, ritmo, formato = a.voz or cfg["voz"], a.ritmo or cfg["ritmo"], a.formato or cfg["formato"]
     con_logo = cfg["logo"] and not a.sin_logo
     con_subs = cfg["subtitulos"] and not a.sin_subtitulos
     logo = {**LOGO_POR_DEFECTO, **getattr(cargar(diseno), "LOGO", {})}
-    print(f"Video {a.slug} · diseño {diseno} · {voz} {ritmo} · logo {'sí' if con_logo else 'no'}"
+    print(f"Video {a.slug} · diseño {diseno} · {formato} · {voz} {ritmo} · logo {'sí' if con_logo else 'no'}"
           f" · subtítulos {'sí' if con_subs else 'no'}")
     salida = carpeta / "salida"
     salida.mkdir(exist_ok=True)
@@ -81,16 +82,18 @@ def main():
     # 2 · animación (el audio lo mezcla Manim en cada beat).
     #     Sin caché: con caché, Manim 0.21 perdía tramos del audio al mezclar voz + efectos.
     #     El render de cada calidad queda en media/videos/escena/<1920p30 | 960p15>/.
-    previo = salida / "media" / "videos" / "escena" / ("1920p30" if a.calidad == "final" else "960p15") / f"{clase}.mp4"
+    #     Manim nombra la carpeta por alto y fps (1920p30, 960p15, 1080p30, 540p15).
+    largo, corto, fps = (1920, 1080, 30) if a.calidad == "final" else (960, 540, 15)
+    previo = salida / "media" / "videos" / "escena" / f"{largo if formato == '9:16' else corto}p{fps}" / f"{clase}.mp4"
     if a.reusar_render and previo.exists():
         video = previo
     else:
         if a.reusar_render:
             print(f"No hay render previo ({previo.relative_to(carpeta)}): animo de nuevo")
-        env = dict(os.environ, CALIDAD=a.calidad)
+        env = dict(os.environ, CALIDAD=a.calidad, FORMATO=formato)
         subprocess.run([PY, "-m", "manim", "render", "--disable_caching", "--media_dir", str(salida / "media"), str(escena_py), clase],
                        check=True, env=env, cwd=RAIZ)
-        video = max((salida / "media" / "videos" / "escena").rglob(f"{clase}.mp4"), key=lambda p: p.stat().st_mtime)
+        video = previo
 
     # 3 · marca de agua (arriba a la izquierda) + subtítulos quemados con el estilo del diseño
     nombre = a.slug + ("" if a.calidad == "final" else "_preview") + (f"_{a.sufijo}" if a.sufijo else "")
@@ -98,8 +101,9 @@ def main():
     w, h = medidas(video)
     entradas, filtros, cadena = ["-i", str(video)], [], "[0:v]"
     if con_logo:
-        tam = round(w * logo["ancho"])
-        x, y = round(w * logo["x"]), round(h * logo["y_centro"] - tam / 2)
+        corto = min(w, h)                                # medidas relativas al lado corto: igual en 9:16 y 16:9
+        tam, x = round(corto * logo["ancho"]), round(corto * logo["x"])
+        y = round(h * logo["y_centro"] - tam / 2) if h > w else x   # en 16:9, mismo margen arriba que a la izquierda
         entradas += ["-i", str(LOGO)]
         filtros += [f"[1:v]scale={tam}:-1:flags=lanczos,format=rgba,colorchannelmixer=aa={logo['opacidad']}[logo]",
                     f"{cadena}[logo]overlay={x}:{y}[v1]"]
@@ -107,7 +111,7 @@ def main():
     if con_subs:
         sys.path.insert(0, str(SETUP / "herramientas"))
         from subtitulos import generar
-        ass = generar(a.slug)
+        ass = generar(a.slug, formato=formato)
         filtros.append(f"{cadena}ass={ass.name}[v2]")
         cadena = "[v2]"
     if filtros:

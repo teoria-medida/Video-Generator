@@ -1,6 +1,7 @@
 ```json
 {
   "diseno": "geometric_plane",
+  "formato": "9:16",
   "duracion_s": 105,
   "voz": "es-MX-DaliaNeural",
   "ritmo": "+8%",

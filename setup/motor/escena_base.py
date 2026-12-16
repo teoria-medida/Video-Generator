@@ -1,4 +1,4 @@
-"""Escena vertical sincronizada por beats con la narración. Común a todos los diseños.
+"""Escena (9:16 o 16:9, ver lienzo.py) sincronizada por beats con la narración. Común a todos los diseños.
 
 Cada diseño la hereda y define:
   - COLORES: nombre de color del guion → hex

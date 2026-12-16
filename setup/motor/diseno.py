@@ -23,9 +23,9 @@ def disponibles():
 
 
 def narrativa(carpeta):
-    """La única narrativa_*.md de la carpeta del video."""
+    """La única narrativa_<tema>.md (o narrativa-<tema>.md) de la carpeta del video."""
     carpeta = Path(carpeta)
-    halladas = sorted(carpeta.glob("narrativa_*.md"))
+    halladas = sorted(carpeta.glob("narrativa[_-]*.md"))
     if not halladas:
         raise FileNotFoundError(f"{carpeta}: falta narrativa_<tema>.md (créala con setup/nuevo-video.sh)")
     if len(halladas) > 1:
@@ -69,7 +69,7 @@ def leer_config(ruta_md):
     nombre = f"{ruta_md.parent.name}/{ruta_md.name}"
     m = BLOQUE_JSON.search(ruta_md.read_text(encoding="utf-8"))
     if not m:
-        raise ValueError(f"{nombre}: falta el bloque ```json con la configuración (mira setup/plantilla-video/narrativa.md)")
+        raise ValueError(f"{nombre}: falta el bloque ```json con la configuración (cópialo de plantilla-json.md)")
     try:
         datos = json.loads(m.group(1))
     except json.JSONDecodeError as e:
@@ -86,7 +86,7 @@ def leer_config(ruta_md):
 
 
 def config_video(slug):
-    """Config de videos/<slug>/ (diseno, duracion_s, voz, ritmo, logo, subtitulos)."""
+    """Config de videos/<slug>/ (diseno, formato, duracion_s, voz, ritmo, logo, subtitulos)."""
     return leer_config(narrativa(VIDEOS / slug))
 
 

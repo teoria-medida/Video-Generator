@@ -25,7 +25,8 @@ def generar_fondo(w=1080, h=1920, semilla=3, piso=True):
     ruta = CACHE / f"fondo_v{VERSION}_{w}x{h}_{semilla}_{int(piso)}.png"
     if ruta.exists():
         return str(ruta)
-    k = w / 1080
+    k = h / 1920               # escala de trazos: misma medida en unidades en 9:16 y 16:9
+    u = h * 9 / 16             # ancho de referencia (= w en 9:16) para radios de luces
 
     # Viñeta radial: centro algo más claro, bordes casi negros
     yy, xx = np.mgrid[0:h, 0:w].astype(float)
@@ -72,7 +73,7 @@ def generar_fondo(w=1080, h=1920, semilla=3, piso=True):
     dl = ImageDraw.Draw(luz)
     for cx, cy, r, c, a in [(0.18, 0.80, 0.30, "#2A5A8C", 55), (0.85, 0.82, 0.28, "#2C7A6C", 45),
                             (0.5, 0.35, 0.45, "#26323D", 60)]:
-        dl.ellipse([(cx - r) * w, cy * h - r * w, (cx + r) * w, cy * h + r * w],
+        dl.ellipse([cx * w - r * u, cy * h - r * u, cx * w + r * u, cy * h + r * u],
                    fill=tuple(int(v) for v in _rgb(c)) + (a,))
     img = Image.alpha_composite(img, luz.filter(ImageFilter.GaussianBlur(90 * k)))
 

@@ -7,12 +7,17 @@ Es el lenguaje visual de `dron-ruta-mas-corta.mp4` y del ejemplo `ejemplo/taxist
 En una escena: `from disenos.pacman import EscenaPacman` · `from disenos.pacman.componentes import Panel, Punto, ecuacion, neon, texto` · `from disenos.pacman.tema import CIAN, VERDE, Y_ECUACIONES`.
 
 ## Formato y composición
-- Vertical **9:16, 1080×1920, 30 fps**. Lienzo de 9 × 16 unidades.
+- **9:16** (por defecto): 1080×1920, 30 fps, lienzo de 9 × 16 unidades. **16:9**: 1920×1080, lienzo de 28.4 × 16 (misma altura; ver *Composición en 16:9*).
 - **Franja superior (y de 5.9 a -1.6):** el dibujo del problema (ciudad, plano, figura), con la píldora de sección arriba.
 - **Franja media (y de -2.9 a -5.2):** las ecuaciones, que aparecen término a término, y una píldora inferior opcional con la conclusión.
 - **Franja baja (y < -6.1):** solo los subtítulos.
 - **Esquinas superiores:** marca de agua a la izquierda (12 % del ancho, 85 % de opacidad) y luna a la derecha, a la misma altura.
 - Una sola idea en pantalla a la vez: lo viejo se atenúa (opacidad de 0.3 a 0.4) o se va con un desvanecimiento hacia abajo.
+
+### Composición en 16:9
+- Las zonas **y** no cambian: píldora arriba (y = 5.9), dibujo, ecuaciones y la franja de subtítulos (y < -6.1).
+- El ancho crece a x ∈ [-14.2, 14.2]. Usa **dos columnas**: el dibujo del problema a la izquierda (x ≈ -7) y las ecuaciones y conclusiones a la derecha (x ≈ +7), las dos a la altura del dibujo (y de 4.5 a -4.5). La píldora queda centrada.
+- No estires figuras al ancho: una ciudad o un plano se ve mejor de 9 a 12 unidades de ancho, con aire alrededor.
 
 ## Fondo
 - Degradado de azul casi negro: `#060816` → `#090B19`.
