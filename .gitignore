@@ -12,3 +12,4 @@ setup/voces/muestras/*/
 
 # respaldos
 *.tar.gz
+.directory
